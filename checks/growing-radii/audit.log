@@ -1,0 +1,12 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+replaying GrowingRadii
+'GrowingRadii.quiet_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingRadii.damp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingRadii.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingRadii.cluster_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingRadii.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingRadii.step_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingRadii.alternating_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingRadii.dominant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingRadii.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingRadii.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
