@@ -1,0 +1,20 @@
+{
+  "scope": "Independent replay of the existing R1.H3.R1 reduction only. Not an LTS verdict for RibbonAudit, Eight or the open H2 step.",
+  "checkout": "480e34a961df7ee8993225c085269984c9dba557",
+  "source_blob": "f57b506360245b7e9cd49e2de494ac46fd80984a",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "command": "OMA_LINT_MERGED=1 bash tools/check.sh reductions/mo-444983.R1.H3.R1.lean",
+  "timing": "check times: lint=0.88 prepare=0.55 stage=1.07 build=24.57 lean=562.45 audit=0.16 total=589.68",
+  "verdict": {
+    "theorem": "OMA.R_mo_444983_R1_H3_R1.main",
+    "target": "OMA.R_mo_444983_R1.H3",
+    "imports": "OMAReductions.R_mo_444983_R1",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "errors": []
+  },
+  "checks": [
+    "OMA guard: ok",
+    "'OMA.R_mo_444983_R1_H3_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
