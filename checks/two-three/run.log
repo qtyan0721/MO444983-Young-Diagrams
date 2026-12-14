@@ -1,0 +1,40 @@
+checked all interpolation values through degree 13
+degree 8 difference Z*(8*X*n + 165*X - 2*Y)
+difference divided by Z after earlier equations 7 0
+difference divided by Z after earlier equations 8 0
+difference divided by Z after earlier equations 9 4*X*(2*K + 8*n - 639)
+difference divided by Z after earlier equations 10 -2*X*(-4*U + 6*n**2 - 189*n + 88992)
+difference divided by Z after earlier equations 11 16*W - 232*X*n**2 - 20328*X*n + 3135061*X
+degree 9 verified
+degree 10 verified
+degree 11 verified
+degree 12 verified
+degree 13 verified
+1+4 characteristic zero projection verified through degree 13
+n=0 degrees [14, 18, 18, 18, 18, 23] resultant gcd 2^796 3^70 7^32 11^32
+11 [14, 1, 0, 0]
+13 [41, 4, 0, 0]
+R -n**2*(-8*K**2 - 2*K*n**2 + 112*K*n - 990*K + 8*n**3 - 229*n**2 - 4944*n - 27225)/(-2*K + 8*n - 165)
+17 [146, 9, 0, 0]
+19 [259, 13, 0, 0]
+line 90*K + n**3 - 9*n**2 + 18*n + 15741
+W=0 reduced gcd n**3 + 39*n**2 - 1611*n - 24057 only D=0
+  n-factor n**2 - 8*n - 165 gcd degree 2
+  n-factor n**3 - 9*n**2 + 378*n + 8316 gcd degree 3
+23 [621, 28, 1, 0]
+line 6*K*n + 180*K + 2*n**3 - 90*n**2 + 2943*n + 31482
+D=0 reduced gcd n^3
+  n-factor n**3 + 84*n**2 - 3411*n + 40878 gcd degree 2
+  n-factor n**3 - 57*n**2 + 2070*n + 44496 gcd degree 4
+line 2*K - 8*n + 165
+  n-factor n**3 - 6*n**2 - 1251*n - 16632 gcd degree 2
+  n-factor n**3 - 9*n**2 + 378*n + 8316 gcd degree 3
+line 6*K*n + 90*K + n**3 - 33*n**2 + 513*n + 15741
+eliminated y (0, 18, 41) 518
+eliminated y (0, 20, 50) 638
+eliminated y (0, 27, 68) 1193
+cubic n**3 - 57*n**2 + 2070*n + 44496 gcd degree 2
+cubic n**3 - 9*n**2 + 378*n + 8316 gcd degree 3
+computing integral resultant
+generic branch certified
+All checks passed
