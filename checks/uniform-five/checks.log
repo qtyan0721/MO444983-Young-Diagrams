@@ -1,0 +1,119 @@
+Separate checks, grouped by stage. Lean output in audit.log.
+prime, cutoff, tagged inputs, distinct keys 3 4 18 18
+prime, cutoff, tagged inputs, distinct keys 5 8 1620 1620
+prime, cutoff, tagged inputs, distinct keys 7 11 119119 118181
+11 [14, 1, 0, 0]
+13 [41, 4, 0, 0]
+17 [146, 9, 0, 0]
+19 [259, 13, 0, 0]
+23 [621, 28, 1, 0]
+checked all interpolation values through degree 14
+degree 8 difference Z*(8*X*n + 165*X - 2*Y)
+difference divided by Z after earlier equations 7 0
+difference divided by Z after earlier equations 8 0
+difference divided by Z after earlier equations 9 4*X*(2*K + 8*n - 639)
+difference divided by Z after earlier equations 10 -2*X*(-4*U + 6*n**2 - 189*n + 88992)
+difference divided by Z after earlier equations 11 16*W - 232*X*n**2 - 20328*X*n + 3135061*X
+degree 9 verified
+degree 10 verified
+degree 11 verified
+degree 12 verified
+degree 13 verified
+degree 14 verified
+n=0 degrees [14, 18, 18, 18, 18, 23] resultant gcd 2^796 3^70 7^32 11^32
+denominator 288*V1
+denominator 288*V1
+denominator 432*V1
+denominator 1728*V1
+denominator 13824*V1**2
+denominator 864*V1**2
+eliminated y 2 (0, 18, 41)
+eliminated y 0 (0, 20, 50)
+eliminated y 3 (0, 27, 68)
+eliminated y 4 (0, 30, 69)
+checked projection
+D=0 reduced gcd n^3
+D done
+common W 149 [2, 3, 5]
+W done
+[(22, 104), (26, 122), (73, 352), (28, 130), (80, 392), (94, 444), (27, 137), (35, 176), (87, 420), (41, 205), (66, 328), (157, 784), (84, 443), (205, 1052)]
+block 0 6 43 2
+block 0 6 59 0
+block 0 7 109 12
+block 0 7 113 0
+block 0 9 463 2
+block 0 10 953 12
+block 0 11 2039 0
+block 0 14 11383 2
+block 0 14 11677 0
+block 0 33 8391314599 2
+block 0 62 260076948259762 0
+block 0 380 194335582841818 0
+line done 0
+[(70, 339), (100, 491), (90, 437), (126, 650), (159, 786), (144, 723), (171, 845), (294, 1480), (210, 1070), (381, 1956)]
+block 1 6 37 26
+block 1 7 109 8
+block 1 9 269 0
+block 1 10 953 8
+block 1 42 3848733788761 1
+line done 1
+[(51, 240), (71, 348), (58, 285), (104, 510), (82, 396), (87, 433), (96, 508), (159, 832)]
+block 2 5 31 2
+block 2 6 43 2
+block 2 7 83 1
+block 2 7 109 8
+block 2 8 241 4
+block 2 9 337 1
+block 2 9 353 2
+block 2 10 953 8
+block 2 405 562926580144540 1
+block 2 97 809117762273457 1
+block 2 309 695728862215099 1
+line done 2
+line done 3
+[(48, 604), (54, 669), (69, 894), (78, 959)]
+block c 7 103 3
+block c 7 109 5
+block c 10 953 5
+block c 12 2113 1
+block c 12 3457 1
+block c 1249 619576478933804 1
+cubic done c
+[(45, 529), (51, 585), (72, 840), (81, 897)]
+block d 7 109 4
+block d 10 953 4
+block d 11 1847 1
+block d 864 655264154169914 1
+block d 704 522127675714604 1
+block d 160 125498835753744 1
+cubic done d
+OK 0 990
+OK 3 1343
+OK 4 1435
+bound 9373707
+crt count 151189
+r3 8019436
+r4 8696674
+gg 1586658
+small support [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 101, 109, 137, 199, 241, 367, 953, 1931, 3359, 3457, 18059] bits left 24097
+test 5 4
+test 5 2
+test 7 1
+test 7 52
+test 8 2
+test 8 2
+test 9 6
+test 10 52
+test 11 2
+test 12 1
+test 12 5
+test 15 6
+test 18 1
+test 175 4
+test 262 1
+test 280 2
+test 46 7
+test 49 18
+test 83 5
+remaining bits 1
+final projection done
