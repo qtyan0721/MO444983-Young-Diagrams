@@ -1,0 +1,4 @@
+'Ribbon.Bridge.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ribbon.Bridge.same_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ribbon.Bridge.seven_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Eigen

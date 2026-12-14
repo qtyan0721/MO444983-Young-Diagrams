@@ -1,0 +1,19 @@
+B 0 terms 1 generator residual 0, all boundary tests passed
+B 1 terms 1 generator residual 0, all boundary tests passed
+B 2 terms 2 generator residual 0, all boundary tests passed
+B 3 terms 4 generator residual 0, all boundary tests passed
+B 4 terms 7 generator residual 0, all boundary tests passed
+B 5 terms 11 generator residual 0, all boundary tests passed
+B 6 terms 16 generator residual 0, all boundary tests passed
+B 7 terms 24 generator residual 0, all boundary tests passed
+B 8 terms 35 generator residual 0, all boundary tests passed
+B 9 terms 50 generator residual 0, all boundary tests passed
+B 10 terms 69 generator residual 0, all boundary tests passed
+B 11 terms 96 generator residual 0, all boundary tests passed
+B 12 terms 132 generator residual 0, all boundary tests passed
+B 13 terms 179 generator residual 0, all boundary tests passed
+B 14 terms 239 generator residual 0, all boundary tests passed
+All logarithm coefficients match 445
+All 31 minors match
+First-diagram substitution L1..14 OK, SIMD numerator exact, slopes -38X and -46X
+Reduced coefficient file and denominators at 11,13 OK
