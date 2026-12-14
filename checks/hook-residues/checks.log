@@ -1,0 +1,11 @@
+States: 412972. Duplicate keys at degree 11 (beyond first in group): 7203. At 12: 0.
+p,degree,raw states,distinct keys,charge orbits 3 4 27 18 6
+previous degree collisions of different classes 13
+p,degree,raw states,distinct keys,charge orbits 5 8 3125 1625 325
+previous degree collisions of different classes 383
+p,degree,raw states,distinct keys,charge orbits 7 12 823543 412972 58996
+previous degree collisions of different classes 12385
+(-2, 1, 1, 3, -2, -2, 1) [1, 0, 0, 4, 4, 1, 6, 6, 2, 1, 5, 6, 5]
+(2, -2, -2, 0, 2, 2, -2) [1, 0, 0, 4, 4, 1, 6, 6, 2, 1, 5, 6, 6]
+minimum nonzero absolute product 23625000000
+upper and lower bounds for absolute difference of quotient sixth sums: 38209879783 38390625000

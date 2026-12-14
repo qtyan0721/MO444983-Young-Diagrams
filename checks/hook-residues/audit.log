@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+replaying HookResidues
+replaying HookFilter
+replaying ChargeSeparation
+'Core.core_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core.census_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core.census_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core.seven_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core.product_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeSeparation.no_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeSeparation.small_collision' depends on axioms: [propext, Quot.sound]
