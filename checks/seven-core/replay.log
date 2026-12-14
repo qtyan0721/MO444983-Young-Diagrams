@@ -1,0 +1,21 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'CoreCollision.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreCollision.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreCollision.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreCollision.no_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoreCollision
+'CoreCollision.tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreCollision.charge_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreCollision.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ChargeStep
+24 (0, 2, 0, 1, 0, -2, -1) (0, -1, 0, 0, 0, 2, -1) (9, 5, 4, 1, 1, 1, 1, 1, 1) (13, 7, 1, 1, 1, 1) (1, 24, 552, 8244, 108684, 1154160, 10784160, 86555520) (1, 24, 552, 8580, 120780, 1408176, 14937120, 138511296) 2 2
+ok CacheInfo(hits=28198, misses=10062, maxsize=None, currsize=10062)
+p 3 area<= 400 cores 253 pairs 52 first indices [(4, 40), (11, 12)]
+all degree-p ties checked Counter()
+p 5 area<= 90 cores 1506 pairs 17262 first indices [(3, 14170), (4, 2141), (7, 826), (8, 42), (15, 73), (19, 10)]
+all degree-p ties checked Counter()
+p 7 area<= 100 cores 24650 pairs 5404191 first indices [(3, 4638123), (4, 567581), (5, 173117), (7, 19026), (8, 2958), (9, 3057), (11, 319), (12, 10)]
+all degree-p ties checked Counter({(4, 2): 9781, (2, 4): 9245})
+area 707 p 7 degree 23 difference 4
+area 707 p 7 degree 23 difference 6
+PASS
