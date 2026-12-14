@@ -23,3 +23,12 @@ prime, cutoff, tagged inputs, distinct keys 3 4 18 18
 prime, cutoff, tagged inputs, distinct keys 5 8 1520 1520
 prime, cutoff, tagged inputs, distinct keys 7 11 43505 43505
 independent minors at 751 [1, 332, 246, 621, 418, 293, 558, 595, 184, 438, 81, 647] [1, 332, 246, 621, 418, 293, 558, 595, 184, 438, 81, 201]
+checked all interpolation values through degree 13
+degree 9 verified
+degree 10 verified
+degree 11 verified
+degree 12 divided by Z at A=0: X*(48*K**2*h**2 - 96*K**2*n - 22140*K**2 + 384*K*h**2*n - 4208*K*h**2 - 816*K*n**2 - 230288*K*n - 9637460*K + 384*V - 1088*X**2 + 768*h**2*n**2 - 16832*h**2*n - 3555396*h**2 - 3008*n**3 - 423192*n**2 - 48432296*n - 162297131)/48
+degree 12 verified
+odd -32*X**2*h*(2*K + 8*n - 639)
+degree 13 even part divided by Z: -(-439296*A*X - 3072*A*Z - 384*B8 - 432*K**2*X*h**2 + 864*K**2*X*n + 481116*K**2*X + 3072*K**2*Z + 192*K*X*h**4 - 2688*K*X*h**2*n + 335824*K*X*h**2 + 4656*K*X*n**2 + 562000*K*X*n + 206635504*K*X + 5056*X**3 + 768*X*h**4*n - 61344*X*h**4 - 3840*X*h**2*n**2 + 1097920*X*h**2*n - 63197100*X*h**2 + 24960*X*n**3 - 302088*X*n**2 + 429277888*X*n + 10763011033*X)/24
+degree 13 verified

@@ -1,5 +1,7 @@
 # Separating adjacent charge candidates at degree 11
 
+See also the [residual-weight-five test](Residual.md), which can be used with arbitrarily large individual charge weights.
+
 MO 444983, 14 December 2026. Unrefereed research with @qtyan0721 and Codex (GPT-6). The starting point is the project's API exploration of crossing two Frobenius products for Durfee ranks 2 and 2 in characteristic zero. Here we treat prime fields, unequal ranks, an extra common vector, and sharpness. See [the preceding odd-prime list bound](../odd-list/README.md) for the general ambiguity and notation.
 
 ## The short-prefix theorem
