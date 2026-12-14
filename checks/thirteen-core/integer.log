@@ -1,0 +1,31 @@
+tuples 1028196
+pivot 11 v 6 mod 13
+pivot 12 d 11 mod 13
+pivot 13 u 12 mod 13*x
+pivot 14 a 12 mod 13*x
+pivot 15 f 11 mod 13
+pivot 17 h 11 mod 13
+pivot 18 j 12 mod 13*x
+pivot 19 o 11 mod 13
+pivot 20 g 12 mod 13*x
+pivot 22 l x
+three tests [73008, 5616, 438]
+survive 24 37
+tuples 173765124
+pivot 7 v 2 mod 13
+pivot 8 b 10 mod 13
+pivot 9 y 3 mod 13
+pivot 10 u 9 mod 13*x
+pivot 11 q0 6 mod 13
+pivot 12 w x
+pivot 13 j 12 mod 13*x
+pivot 14 f 5 mod 13*x
+pivot 15 t0 11 mod 13*x
+pivot 16 h 10 mod 13*x
+pivot 17 o 11 mod 13*x
+pivot 19 l x
+three tests [13359281, 1026945, 78667]
+survive 22 6080
+survive 23 466
+survive 24 39
+PASS

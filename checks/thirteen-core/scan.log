@@ -1,0 +1,108 @@
+tuples 1028196
+pivot 11 v 6 mod 13
+pivot 12 d 11 mod 13
+pivot 13 u 12 mod 13*x
+pivot 14 a 12 mod 13*x
+pivot 15 f 11 mod 13
+pivot 17 h 11 mod 13
+pivot 18 j 12 mod 13*x
+pivot 19 o 11 mod 13
+pivot 20 g 12 mod 13*x
+pivot 22 l x
+three tests [73008, 5616, 438]
+survive 24 37
+tuples 173765124
+pivot 7 v 2 mod 13
+pivot 8 b 10 mod 13
+pivot 9 y 3 mod 13
+pivot 10 u 9 mod 13*x
+pivot 11 q0 6 mod 13
+pivot 12 w x
+pivot 13 j 12 mod 13*x
+pivot 14 f 5 mod 13*x
+pivot 15 t0 11 mod 13*x
+pivot 16 h 10 mod 13*x
+pivot 17 o 11 mod 13*x
+pivot 19 l x
+three tests [13359281, 1026945, 78667]
+survive 22 6080
+survive 23 466
+survive 24 39
+example 0 1 25 (-6, 5, -2, 4, -2, -6, 14, -1, -2, -1, 0, 3, -6) (-3, -1, 1, -4, 3, 5, -14, 5, 6, 2, -4, -2, 6)
+0 Counter({25: 13})
+1 Counter({25: 26})
+example 2 2 26 (4, 5, -2, -4, -2, 2, 5, 4, -5, -4, 2, -4, -1) (4, 0, 4, 5, 2, 3, -24, 0, 2, 3, 1, 5, -5)
+2 Counter({25: 26, 26: 13})
+3 Counter({25: 39, 26: 13})
+4 Counter({25: 52, 26: 13})
+5 Counter({25: 65, 26: 13})
+6 Counter({25: 78, 26: 13})
+7 Counter({25: 91, 26: 13})
+8 Counter({25: 104, 26: 13})
+9 Counter({25: 117, 26: 13})
+10 Counter({25: 130, 26: 13})
+11 Counter({25: 143, 26: 13})
+12 Counter({25: 156, 26: 13})
+13 Counter({25: 169, 26: 13})
+14 Counter({25: 182, 26: 13})
+15 Counter({25: 195, 26: 13})
+16 Counter({25: 208, 26: 13})
+17 Counter({25: 221, 26: 13})
+18 Counter({25: 234, 26: 13})
+19 Counter({25: 247, 26: 13})
+20 Counter({25: 260, 26: 13})
+21 Counter({25: 273, 26: 13})
+22 Counter({25: 286, 26: 13})
+23 Counter({25: 299, 26: 13})
+24 Counter({25: 312, 26: 13})
+25 Counter({25: 325, 26: 13})
+26 Counter({25: 338, 26: 13})
+27 Counter({25: 351, 26: 13})
+28 Counter({25: 364, 26: 13})
+29 Counter({25: 377, 26: 13})
+30 Counter({25: 390, 26: 13})
+31 Counter({25: 403, 26: 13})
+32 Counter({25: 416, 26: 13})
+33 Counter({25: 429, 26: 13})
+34 Counter({25: 442, 26: 13})
+35 Counter({25: 455, 26: 13})
+36 Counter({25: 468, 26: 13})
+37 Counter({25: 481, 26: 13})
+38 Counter({25: 494, 26: 13})
+39 Counter({25: 507, 26: 13})
+40 Counter({25: 520, 26: 13})
+41 Counter({25: 533, 26: 13})
+42 Counter({25: 546, 26: 13})
+43 Counter({25: 559, 26: 13})
+44 Counter({25: 572, 26: 13})
+45 Counter({25: 585, 26: 13})
+46 Counter({25: 598, 26: 13})
+47 Counter({25: 598, 26: 26})
+48 Counter({25: 611, 26: 26})
+49 Counter({25: 624, 26: 26})
+50 Counter({25: 637, 26: 26})
+51 Counter({25: 650, 26: 26})
+52 Counter({25: 663, 26: 26})
+53 Counter({25: 676, 26: 26})
+54 Counter({25: 689, 26: 26})
+55 Counter({25: 702, 26: 26})
+56 Counter({25: 715, 26: 26})
+57 Counter({25: 728, 26: 26})
+58 Counter({25: 741, 26: 26})
+59 Counter({25: 754, 26: 26})
+60 Counter({25: 767, 26: 26})
+61 Counter({25: 780, 26: 26})
+62 Counter({25: 793, 26: 26})
+63 Counter({25: 806, 26: 26})
+64 Counter({25: 819, 26: 26})
+65 Counter({25: 832, 26: 26})
+66 Counter({25: 845, 26: 26})
+67 Counter({25: 858, 26: 26})
+68 Counter({25: 871, 26: 26})
+69 Counter({25: 884, 26: 26})
+70 Counter({25: 897, 26: 26})
+71 Counter({25: 910, 26: 26})
+72 Counter({25: 923, 26: 26})
+73 Counter({25: 936, 26: 26})
+74 Counter({25: 949, 26: 26})
+75 Counter({25: 962, 26: 26})
