@@ -1,0 +1,21 @@
+w,k=1 1
+covered split 0 1
+to test []
+bad primes and equal-area witnesses {}
+w,k=2 3
+infinite bad prime set, chart 0 2 0 0
+w,k=2 4
+covered split 0 2
+covered split 1 1
+to test [3]
+bad primes and equal-area witnesses {}
+w,k=3 4
+covered split 0 3
+covered split 1 2
+to test [3]
+bad primes and equal-area witnesses {}
+w,k=3 5
+covered split 0 3
+covered split 1 2
+to test [3, 5]
+bad primes and equal-area witnesses {}
