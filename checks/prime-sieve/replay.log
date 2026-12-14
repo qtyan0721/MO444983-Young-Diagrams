@@ -1,0 +1,31 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'CoreSieve.periodic_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreSieve.filter_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreSieve.boundary' depends on axioms: [propext, Quot.sound]
+'CoreSieve.last_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreSieve.graph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreSieve.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreSieve.mixed_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreSieve.slope_identity' depends on axioms: [propext, Quot.sound]
+'CoreSieve.encoded_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Sieve
+p,r,slope,only possible last coordinate: 13 2 1 6
+p,r,slope,only possible last coordinate: 17 2 8 3
+p,r,slope,only possible last coordinate: 19 4 16 2
+p,r,slope,only possible last coordinate: 23 4 17 11
+p,r,slope,only possible last coordinate: 29 2 11 16
+p,r,slope,only possible last coordinate: 29 8 9 18
+p,r,slope,only possible last coordinate: 31 6 16 17
+p,r,slope,only possible last coordinate: 37 10 25 22
+p,r,slope,only possible last coordinate: 41 2 7 37
+residual 22 [10, 8, 13, 1] roots [11, 16, 17]
+residual 24 [12, 7, 13, 5, 16] roots [11, 17]
+pairs at indices 20,23 [(20, 16, 17), (23, 4, 12)]
+checked paired coefficients 17 2
+checked paired coefficients 19 2
+checked paired coefficients 23 2
+checked paired coefficients 29 4
+checked paired coefficients 31 6
+checked paired coefficients 37 8
+checked paired coefficients 41 10
+PASS
