@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+replaying AreaRigidity
+'AreaRigidity.eliminate' depends on axioms: [propext, Quot.sound]
+'AreaRigidity.next_row' depends on axioms: [propext, Quot.sound]
+'AreaRigidity.obstruction' depends on axioms: [propext, Quot.sound]
+'AreaRigidity.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AreaRigidity.integer_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AreaRigidity.no_removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AreaRigidity.main_constant' depends on axioms: [propext]
+'AreaRigidity.residual_change' depends on axioms: [propext, Quot.sound]
+'AreaRigidity.residual_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AreaRigidity.min_mass' depends on axioms: [propext, Quot.sound]
+'AreaRigidity.min_mass_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
