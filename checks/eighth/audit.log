@@ -1,0 +1,21 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+replaying ChargeMoments
+replaying Oriented
+replaying Eighth
+'ChargeMoments.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeMoments.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeMoments.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeMoments.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeMoments.alternate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeMoments.no_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeMoments.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeMoments.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeMoments.strengthen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeMoments.excludes_small' depends on axioms: [propext, Quot.sound]
+'Core.seven_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core.even_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core.mixed8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core.two_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core.core_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core.extra_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core.enhanced_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
