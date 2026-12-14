@@ -1,0 +1,8 @@
+rank 45
+B 3 new terms (indices shifted by one): {(3,): Fraction(1, 1)}
+B 4 new terms (indices shifted by one): {(2, 2): Fraction(1, 1)}
+B 5 new terms (indices shifted by one): {(5,): Fraction(1, 1)}
+B 7 new terms (indices shifted by one): {(4, 2): Fraction(-16, 1), (7,): Fraction(1, 1)}
+Counter({'all': 1437388, 'moving': 8774, 'fixed b7': 2152, 'moving b7': 118, 'max shift': 43})
+Direct bead-hole products and moments OK: 2270
+First deletion discrepancy (9 means unresolved through 8): [(1, 1612), (2, 550), (3, 84), (4, 18), (5, 6)]

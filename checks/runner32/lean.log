@@ -1,0 +1,9 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+replaying RunnerRigidity
+replaying MovingMoments
+'RunnerRigidity.exceptional_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RunnerRigidity.two_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingMoments.size_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingMoments.tail_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingMoments.three_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingMoments.tail_unique' depends on axioms: [propext]
