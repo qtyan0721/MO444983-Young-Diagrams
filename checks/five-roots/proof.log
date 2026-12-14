@@ -1,0 +1,20 @@
+checked all interpolation values through degree 14
+degree 9 verified
+degree 10 verified
+degree 11 verified
+degree 12 verified
+degree 13 verified
+degree 14 verified
+special L=0 and n=-15 checked
+primitive projection degrees [48, 46, 51]
+29 n and y 24 14
+367 n=0 excluded
+18059 n=0 excluded
+61231 n and y 32844 4657
+3589661 n and y 385624 492083
+4156183 n and y 1419295 2438478
+no general case remains
+prime and surviving ordered pairs before splitting 13 2
+prime and surviving ordered pairs before splitting 19 2
+prime and surviving ordered pairs before splitting 103 2
+p=11 tested, through 8,9,10: [146530, 3, 0, 0]
