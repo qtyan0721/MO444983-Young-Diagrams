@@ -1,0 +1,74 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ChargeList.exact_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeList.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeList.no_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Fiber
+'ChargeList.cubic_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeList.cubic_nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeList.crosses_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeList.in_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeList.double_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChargeList.list_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Degree
+minors agree 3
+minors agree 5
+minors agree 7
+minors agree 11
+minors agree 13
+minors agree 17
+minors agree 19
+minors agree 23
+p, branches sampled, max list 3 2 1
+p, branches sampled, max list 5 3 1
+p, branches sampled, max list 7 4 1
+p, branches sampled, max list 11 6 1
+p, branches sampled, max list 13 7 1
+p, branches sampled, max list 17 9 1
+r,q,H,count 2 4 7 2
+r,q,H,count 2 6 9 2
+r,q,H,count 2 8 11 19
+r,q,H,count 2 10 13 19
+r,q,H,count 2 12 15 19
+r,q,H,count 2 14 17 19
+r,q,H,count 2 16 19 19
+r,q,H,count 2 18 21 2
+p, branches sampled, max list 19 10 1
+p, branches sampled, max list 23 12 1
+p, branches sampled, max list 29 15 1
+p, branches sampled, max list 31 16 1
+p, branches sampled, max list 37 19 1
+At 19, omitting index 20: 38 orbits at area 10108
+Up to index 20 largest residual class 4
+Up to index 21 largest residual class 4
+Up to index 22 largest residual class 2
+Up to index 23 largest residual class 1
+1
+20 [(0, 12), (1, 14), (2, 5)]
+21 [(0, 3)]
+22 [(0, 17), (1, 14), (2, 2), (3, 1)]
+23 [(0, 4), (1, 5), (2, 6), (3, 8)]
+24 [(0, 4), (1, 1), (2, 13), (3, 1), (4, 16)]
+25 [(0, 15), (1, 9), (2, 10), (3, 11), (4, 13)]
+26 [(0, 18), (1, 17), (2, 17), (3, 14), (4, 10)]
+12
+20 [(0, 10), (1, 13), (2, 13)]
+21 [(0, 3)]
+22 [(0, 15), (1, 8), (2, 13), (3, 1)]
+23 [(0, 13), (1, 1), (2, 4), (3, 9)]
+24 [(0, 16), (1, 7), (2, 13), (3, 5), (4, 16)]
+25 [(0, 3), (1, 6), (2, 11), (3, 7), (4, 13)]
+26 [(0, 15), (1, 3), (2, 2), (3, 13), (4, 10)]
+19 2 8 24 4 16 16 19
+23 2 10 32 4 2 2 23
+29 6 12 32 4 21 21 29
+31 2 14 48 4 22 22 31
+41 6 18 56 4 19 19 6
+59 18 24 72 8 33 33 10
+23 2 10 27 3 16 16 23
+31 2 14 39 3 15 15 31
+43 2 20 57 3 13 13 5
+47 2 22 63 3 37 37 5
+53 6 24 65 3 18 18 5
+mixed coefficients 0 [(21, 17, 17), (22, 13, 4)]
+mixed coefficients 1 [(21, 17, 17), (22, 11, 2)]
+PASS
