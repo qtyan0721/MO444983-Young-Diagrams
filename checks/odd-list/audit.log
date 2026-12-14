@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+replaying CoreList
+replaying GeoList
+'CoreList.Data.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreList.Data.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreList.Data.encode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreList.Data.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreList.Data.binary_of_small_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreList.Data.single_of_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreList.loss_two' depends on axioms: [propext, Quot.sound]
+'CoreList.size_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreList.unary_order' depends on axioms: [propext, Quot.sound]
+'CoreList.pair_order' depends on axioms: [propext, Quot.sound]

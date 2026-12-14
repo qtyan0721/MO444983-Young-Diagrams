@@ -1,0 +1,37 @@
+independent diagram comparisons 4788
+exhaustive p, inputs 3 18
+exhaustive p, inputs 5 1625
+p and sizes for each leading position and zero 7 [1, 1, 1, 1]
+p and sizes for each leading position and zero 11 [1, 1, 1, 1, 1, 1]
+p and sizes for each leading position and zero 13 [1, 1, 1, 1, 1, 1, 1]
+p and sizes for each leading position and zero 17 [1, 1, 1, 1, 1, 1, 1, 1, 1]
+p and sizes for each leading position and zero 19 [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+p and sizes for each leading position and zero 23 [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+p and sizes for each leading position and zero 29 [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+p and sizes for each leading position and zero 31 [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+full integer lifts 26
+p=11, tag 70 two suffixes at degrees 21..23 [(4, 1, 6), (4, 1, 0)]
+p, exact area 19 17
+degree 4 r 2 q 2 states 1
+degree 7 r 2 q 4 states 2
+degree 9 r 2 q 6 states 2
+degree 11 r 2 q 8 states 19
+degree 13 r 2 q 10 states 19
+degree 15 r 2 q 12 states 19
+degree 17 r 2 q 14 states 19
+degree 19 r 2 q 16 states 19
+degree 21 r 2 q 18 states 19
+after all prefix checks 1
+p, exact area 23 21
+degree 4 r 2 q 2 states 1
+degree 7 r 2 q 4 states 2
+degree 9 r 2 q 6 states 2
+degree 11 r 2 q 8 states 2
+degree 13 r 2 q 10 states 23
+degree 15 r 2 q 12 states 23
+degree 17 r 2 q 14 states 23
+degree 19 r 2 q 16 states 23
+degree 21 r 2 q 18 states 23
+degree 23 r 2 q 20 states 23
+degree 25 r 2 q 22 states 23
+after all prefix checks 1
