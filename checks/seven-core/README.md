@@ -130,3 +130,25 @@ Run bash replay.sh in this directory with Lean 4.33.1, Mathlib at 0df444a360eaa6
 The finite checks use exact integer corner recursion in test7.py and modular remainder determinants in verify.py. The latter groups equal-area charge vectors by successive B coefficients, checking the leading coefficient on representatives of each split and on every degree-p tie. The enumeration bounds in collide.py follow from completing squares in (1). The class representatives identify c with −c*. For p=7 through area 100 there are 24,650 representatives and 5,404,191 same-area pairs. All are separated. All 19,026 ties at degree 7 obey (6). The two constructed pairs in lifted.py check a first difference at 23, outside the small-weight examples. These finite tests do not substitute for the paper proof. See replay.log.
 
 A concrete tie is the pair (9,5,4,1,1,1,1,1,1) and (13,7,1,1,1,1), both 7-cores of size 24. The normalized values through index 6 agree modulo 7. At 7 their integer values are 86,555,520 and 138,511,296; the first minus the second is 2 modulo 7. They are not a counterexample to reconstruction.
+## 8. How far do the low digits determine the observations?
+
+**Finite test (sufficient, paper proof).** For any odd prime p the residues of B at indices 0 through 3p−1 depend only on the charge vector modulo p and the **core size** modulo p². The size of the original diagram must not be substituted here.
+
+Indeed take two lifts with the same data. Their antisymmetric increment is divisible by p and its first moment by p², by (1) and the congruence of all the charges. Thus H is at least 3p, including the possibility of infinity. For the symmetric comparison e is divisible by p, hence i≥3p−1. If neither direction is zero then j≥2 and K≥3p+1. This proves the assertion. The order 3p cannot in general be included for p≥5. Take v with v(1)=2, v(2)=−1, extend antisymmetrically and set other entries to zero. The charges pv and −pv have equal area, zero first moment and opposite nonzero third moments after division by p (the difference is −24 mod p). They first separate at 3p.
+
+Consequently a finite sufficient test for unrestricted core recovery at fixed p is to separate residues up to negative reversal within each tag of core size modulo p², using these 3p terms. Choose representatives summing to zero, and adjust the tag by transferring a multiple of p between neighboring runners. Equation (1) shows that transferring p from the first to the second increases the tag by p modulo p². Thus at most p^p tagged representatives are needed before symmetry, since there are p^(p−1) zero-sum residues and p possible tags per residue. If separation succeeds, full B equality gives congruent charges after optional conjugation, and §5 then applies. Failure of the finite test need not imply failure of full recovery. No exhaustive test at p=11 is claimed. The file normalize.py checks sample lifts independently.
+
+## 9. An infinite obstruction to stopping at index 11
+
+For p=11, from left to right in centered coordinates, take
+
+    c = (−1,−2,1,1,0,0,1,0,0,0,0)
+    d = (−1,1,1,−1,1,1,0,1,0,−1,−2).
+
+Both cores have size 53. In the orientation B(c)−B(d), the degree-7 contributions are 1 and 6·9, summing to zero mod 11. The common residues at indices 0 through 11 are
+
+    1,9,6,1,2,0,7,2,0,2,4,6.
+
+The next two integer values (one per core) are 93791823674614272 and 39062741258867328, residues 9 and 2. Integer corner recursion and reduction of the particle polynomial agree. The integer observations already differ at index 3. These are not counterexamples to MO 444983.
+
+Put v=(1,0,−1,0,0,0,0,0,0,0,0). For any integer t≥0 add 121t v to both charges. The two new sizes are both 53−24·121t+11·121²t² by (1), strictly increasing on the nonnegative integers. All indices below 121 are preserved modulo 11 by Frobenius, so each pair first separates at index 12. Run python witness.py and python normalize.py for the small checks. The optional search python eleven.py enumerates candidate ties up to core size 65.
