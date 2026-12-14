@@ -1,0 +1,49 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Eleven.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven.area_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven.ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven.content' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Eleven
+3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ] 2.3.5 1.14.0
+Interpolation 1 2
+Interpolation 2 4
+Interpolation 3 7
+Interpolation 4 12
+Interpolation 5 19
+Interpolation 6 30
+Interpolation 7 45
+Interpolation 8 67
+Interpolation 9 97
+Interpolation 10 139
+Interpolation 11 195
+Interpolation 12 272
+Interpolation 13 373
+Interpolation 14 508
+Interpolation 15 684
+Interpolation 16 915
+Interpolation 17 1212
+Interpolation 18 1597
+Interpolation 19 2087
+Interpolation 20 2714
+Easy branches passed
+free tuples 366025
+pivot 7 v 8 mod 11
+pivot 8 b 3 mod 11
+pivot 9 y 5 mod 11
+pivot 10 u 3 mod 11*x
+pivot 11 d 10 mod 11
+pivot 12 c 10 mod 11*x
+pivot 13 f 9 mod 11
+pivot 14 e x
+pivot 15 h 9 mod 11
+survivors 16 32967
+pivot 17 g 10 mod 11*x
+survivors 18 3031
+survivors 19 295
+survivors 20 28
+Tagged comparisons: Counter({21: 297, 23: 11})
+Witness (2, 1, 2, -4, 2, -2, -2, -10, 1, 2, 8) B23 = 2575641338762264454443997926387575330758786116879851585536000 mod 11 = 1
+Witness (4, 2, -2, -2, -12, 4, 2, 2, 2, 2, -2) B23 = 3220395818719889987958457277201740887915806546574221721600000 mod 11 = 6
+Conditional quotient bound 77 4038676282324750 < 4222968750000000 (scale 10000)
+PASS
