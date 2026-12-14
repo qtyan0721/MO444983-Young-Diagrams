@@ -1,0 +1,25 @@
+degree, interpolation points 1 2
+degree, interpolation points 2 4
+degree, interpolation points 3 7
+degree, interpolation points 4 12
+degree, interpolation points 5 19
+degree, interpolation points 6 30
+degree, interpolation points 7 45
+degree, interpolation points 8 67
+degree, interpolation points 9 97
+degree, interpolation points 10 139
+degree, interpolation points 11 195
+degree 8 difference Z*(8*X*n + 165*X - 2*Y)
+difference divided by Z after earlier equations 7 0
+difference divided by Z after earlier equations 8 0
+difference divided by Z after earlier equations 9 4*X*(2*K + 8*n - 639)
+difference divided by Z after earlier equations 10 -2*X*(-4*U + 6*n**2 - 189*n + 88992)
+difference divided by Z after earlier equations 11 16*W - 232*X*n**2 - 20328*X*n + 3135061*X
+2+2 symmetric elimination checked
+1+3 discriminant product reduced -20862710362399160120163050765082466944*n**2 + 403331754721004736095584971606525969024*n + 10118345867233373117515552650138501045504
+11: orbits at weights 0..3 [1, 60, 1565, 20270]
+751: exact area 423565834 prefix and final terms [1, 332, 246, 621, 418, 293, 558, 595, 184, 438, 81] 647 201
+prime, cutoff, tagged inputs, distinct keys 3 4 18 18
+prime, cutoff, tagged inputs, distinct keys 5 8 1520 1520
+prime, cutoff, tagged inputs, distinct keys 7 11 43505 43505
+independent minors at 751 [1, 332, 246, 621, 418, 293, 558, 595, 184, 438, 81, 647] [1, 332, 246, 621, 418, 293, 558, 595, 184, 438, 81, 201]
