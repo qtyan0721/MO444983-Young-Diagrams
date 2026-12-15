@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'MovingZeros.logDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingZeros.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingZeros.no_missing_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker MovingZeros exit 0
+'MovingZeros.weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingZeros.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker Bounds exit 0
+Python 3.12.16
+Loss-two coefficient checked for 2 <= j <= 1000 (999 rows).
+Formal example checked through degree 128. No diagram pair asserted.
