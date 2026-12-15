@@ -1,0 +1,5 @@
+nonzero differences 22072 matched residues 31057 forced by coarse bound 56
+double roots (prime tests) 9385 nonzero tests with stronger mass bound 87585 folded order >=7 0
+pure differences: 1100 tests passed
+r=2, primes through 13: 21621600
+targeted folded order >=7 tests 37 last area 33
