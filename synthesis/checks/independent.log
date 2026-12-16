@@ -1,0 +1,5 @@
+example (6, 3, 3, 3, 3) B (1, 18, 306, 3216, 29880, 213120, 1330560, 6816960) f 1429428 E6 4320
+example (6, 4, 4, 2, 2) B (1, 18, 306, 3216, 29880, 213120, 1330560, 6808320) f 6534528 E6 5400
+max area 42 diagrams 313065 transpose orbits 156831
+maximum window fibre 1 up/down tests 684
+hidden support checks {'two_rows': 2236, 'row_column': 15}

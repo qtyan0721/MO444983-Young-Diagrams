@@ -1,0 +1,239 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling TwoSteps
+'SupportGap.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportGap.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportGap.visibleSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Fiber
+'YoungFiber.bit_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungFiber.atMostTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungFiber.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungFiber.adjacentTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Stair
+Compiling Contrast
+Compiling ModThree
+Compiling Audit
+'Stair.oddStep' depends on axioms: [propext, Quot.sound]
+'Stair.firstReflect' depends on axioms: [propext, Quot.sound]
+'Stair.pivotExpansion' depends on axioms: [propext, Quot.sound]
+'Stair.twoAffine' depends on axioms: [propext, Quot.sound]
+'Stair.quadraticRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.quadraticThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.cubicReduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.cubicFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.quarticReduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.quarticFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.removeAverage' depends on axioms: [propext, Quot.sound]
+'Contrast.move' depends on axioms: [propext]
+'Contrast.degreeFour' depends on axioms: [propext, Quot.sound]
+'Contrast.degreeThree' depends on axioms: [propext, Quot.sound]
+'Contrast.derivative' depends on axioms: [propext, Quot.sound]
+'Contrast.integerGap' depends on axioms: [propext, Quot.sound]
+'Contrast.sizeGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModThree.noTriple' depends on axioms: [propext]
+'ModThree.viete' depends on axioms: [propext, Quot.sound]
+'ModThree.eliminateSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModThree.powerFourGap' depends on axioms: [propext, Quot.sound]
+'ModThree.fourthTriple' depends on axioms: [propext]
+'ModThree.fourthWeight' depends on axioms: [propext, Quot.sound]
+'ModThree.oddSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Band
+'Band.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.area_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.two_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.all_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.small_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BesselLine
+'T06.Pairs.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T06.Pairs.infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T06.Pairs.noLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T06.Pairs.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T06.Pairs.odd_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Border
+'T06.Border.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T06.Border.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T06.Border.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T06.Border.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Centers
+'MO444983.Wings.square_from_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Wings.params' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Wings.disc_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Wings.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Wings.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Wings.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Wings.centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Charge
+'Charge.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charge.oneShift' depends on axioms: [propext, Quot.sound]
+'Charge.farSame' depends on axioms: [propext, Quot.sound]
+'Charge.farOpposite' depends on axioms: [propext, Quot.sound]
+'Charge.twoEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charge.minWeight' depends on axioms: [propext, Quot.sound]
+'Charge.areaGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charge.noResonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CoreSeven
+'Seven.uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.sieve' depends on axioms: [propext, Quot.sound]
+'Seven.four_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Cubic
+'T07.Cubic.step_box' depends on axioms: [propext, Quot.sound]
+'T07.Cubic.step_sq' depends on axioms: [propext, Quot.sound]
+'T07.Cubic.box_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Cubic.sq_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Cubic.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Cubic.two_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Dyadic
+'MO444983.Dyadic.even_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Dyadic.ghost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Dyadic.odd_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Dyadic.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling EmptyMoment
+'EmptyMoment.right_inverse' depends on axioms: [propext]
+Compiling Exact
+'MO444983.Witness.moments' does not depend on any axioms
+'MO444983.Witness.obstruction' depends on axioms: [propext, Quot.sound]
+Compiling Filter
+'Filtered.product_of_intersection' depends on axioms: [propext]
+'Filtered.two_step' depends on axioms: [propext]
+'Filtered.first_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling First
+'FirstSupport.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Gaps
+'MO444983.Gaps.parity' depends on axioms: [propext, Quot.sound]
+'MO444983.Gaps.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Gaps.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO444983.Gaps.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Hankel
+'Support.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Support.psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Support.kernel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Support.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Higher
+'Higher.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Higher.newton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Higher.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Lift
+'CornerLift.area_shift' depends on axioms: [propext, Quot.sound]
+'CornerLift.balance' depends on axioms: [propext, Quot.sound]
+'CornerLift.doublePole' depends on axioms: [propext, Quot.sound]
+'CornerLift.triplePole' depends on axioms: [propext, Quot.sound]
+'CornerLift.localChecks' depends on axioms: [propext]
+Compiling LimitSeven
+'SevenBound.two' depends on axioms: [propext, Quot.sound]
+'SevenBound.three' depends on axioms: [propext, Quot.sound]
+Compiling Local
+'CornerLocal.pade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CornerLocal.cubic' depends on axioms: [propext, Quot.sound]
+'CornerLocal.quadratic' depends on axioms: [propext, Quot.sound]
+'CornerLocal.opposite' depends on axioms: [propext, Quot.sound]
+'CornerLocal.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CornerLocal.slots' depends on axioms: [propext, Quot.sound]
+'CornerLocal.noTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling MomentRecovery
+'YoungMomentRecovery.signed_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Observation
+'YoungObservation.prefix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungObservation.area_and_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungObservation.first_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Poles
+'T07.Poles.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Poles.first_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Poles.binomial_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Poles.height' depends on axioms: [propext, Quot.sound]
+'T07.Poles.asymmetric' depends on axioms: [propext, Quot.sound]
+'T07.Poles.order_count' depends on axioms: [propext, Quot.sound]
+'T07.Poles.equal_depth' depends on axioms: [propext, Quot.sound]
+'T07.Poles.square_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Rank
+'Rank.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.imageId' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.imageLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.noRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.lastStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Saturation
+'EndpointObstruction.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointObstruction.crossRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointObstruction.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointObstruction.oddSum' depends on axioms: [propext, Quot.sound]
+Compiling Sharp
+'Sharp.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.exact_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Signs
+'Seven.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SquareBound
+'YoungMomentRecovery.small_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungMomentRecovery.cost_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Tower
+'Tower.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower.wick_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower.clipping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower.adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower.lattice' depends on axioms: [propext, Quot.sound]
+'Tower.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower.switchMod' depends on axioms: [propext, Quot.sound]
+'Tower.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TwoDirections
+'TwoDirections.product_rule' depends on axioms: [propext, Quot.sound]
+'TwoDirections.mixed_rule' depends on axioms: [propext, Quot.sound]
+'TwoDirections.first_even' depends on axioms: [propext, Quot.sound]
+'TwoDirections.no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDirections.symmetric_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDirections.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Valuation
+'TwoDirections.resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Variance
+'T07.Variance.pairSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Variance.gapBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Variance.gapEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Variance.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Variance.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T07.Variance.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling WindowFiber
+'WindowFiber.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowFiber.atMostTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowFiber.oneBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowFiber.withinWindow' depends on axioms: [propext, Quot.sound]
+'WindowFiber.endpointInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WindowFiber
+replaying Variance
+replaying Valuation
+replaying TwoDirections
+replaying Tower
+replaying SquareBound
+replaying Signs
+replaying Sharp
+replaying Saturation
+replaying Rank
+replaying Poles
+replaying Observation
+replaying MomentRecovery
+replaying Local
+replaying LimitSeven
+replaying Lift
+replaying Higher
+replaying Hankel
+replaying Gaps
+replaying First
+replaying Filter
+replaying Exact
+replaying EmptyMoment
+replaying Dyadic
+replaying Cubic
+replaying CoreSeven
+replaying Charge
+replaying Centers
+replaying Border
+replaying BesselLine
+replaying Band
+replaying Audit
+replaying ModThree
+replaying Contrast
+replaying Stair
+replaying Fiber
+replaying TwoSteps

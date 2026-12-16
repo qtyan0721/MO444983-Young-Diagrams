@@ -1,0 +1,321 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=26mm,top=26mm,bottom=26mm,headheight=15pt]{geometry}
+\usepackage{tikz}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{123553}
+\definecolor{accent}{HTML}{006C69}
+\usepackage[colorlinks=true,allcolors=accent,pdftitle={Two candidates for a Young diagram from extension counts},pdfauthor={MO444983 project, qtyan0721}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink} YOUNG DIAGRAMS \enspace / \enspace MO444983}
+\fancyhead[R]{\small\sffamily\color{ink} Research preprint \enspace $\cdot$ \enspace 17 December 2026}
+\fancyfoot[L]{\small\sffamily\color{accent} \href{https://github.com/qtyan0721/MO444983-Young-Diagrams}{qtyan0721 / MO444983-Young-Diagrams}}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\setlength\parindent{1.25em}
+\setlength\parskip{2.4pt}
+\setlength\abovedisplayskip{7pt}
+\setlength\belowdisplayskip{7pt}
+\newtheoremstyle{paper}{7pt}{6pt}{\itshape}{}{\bfseries\color{ink}}{.}{.5em}{}
+\theoremstyle{paper}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\secname}[1]{\section{\texorpdfstring{\color{ink}#1}{#1}}}
+\newcommand{\lead}[1]{\par\noindent{\bfseries\color{accent}#1.}\enspace}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+\newcommand{\dlt}{\Delta}
+\newcommand{\vt}{\varnothing}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\half}{\tfrac12}
+\newcommand{\SN}{\mathfrak S}
+\newcommand{\sg}{\operatorname{sgn}}
+\newcommand{\f}{f^\lambda}
+\newcommand{\prj}{\href{https://github.com/qtyan0721/MO444983-Young-Diagrams}{project repository}}
+\raggedbottom
+\begin{document}
+\noindent{\color{accent}\sffamily\bfseries ALGEBRAIC COMBINATORICS \enspace / \enspace PARTIAL RESULTS}
+\par\vspace{7pt}
+\noindent{\color{ink}\LARGE\bfseries Two candidates for a Young diagram\\[3pt] from extension counts\par}
+\vspace{8pt}\noindent
+MO444983 project \enspace $\cdot$ \enspace
+\href{https://github.com/qtyan0721}{\texttt{@qtyan0721}} (research direction)\\
+{\small AI-assisted manuscript prepared for public review. See the scope statement on page~\pageref{scope}.}
+\par\vspace{9pt}
+\noindent\textbf{Abstract.}
+Fix a standard Young tableau and count its extensions at every size. We prove that these counts leave at most two possible shapes up to transposition. At known area $n$, a normalized window of at most $4\lfloor\sqrt{n/2}\rfloor$ positive indices at the end of the deletion sequence suffices for this bound. The only possible ambiguity starts with two adjacent even cycle lengths. One additional row-and-column endpoint count at a specified rank distinguishes the candidates. We also construct pairs with an arbitrarily long common initial deletion segment and prescribed odd first discrepancy of rank at least seven in the normalized terminal data. General uniqueness from extension counts alone remains open in this work.
+
+\secname{The inverse problem}
+For $\lambda\vdash n$, let $e_j$ and $g_j$ count saturated chains of $j$ upward and downward steps, respectively, starting at $\lambda$ in Young's lattice. Both start with $1$. Labelling each added box in order identifies upward chains with extensions of any fixed tableau on $\lambda$. Write $\lambda'$ for transpose and $\f=g_n$ for the number of standard tableaux. Put
+\[
+ B_j=\fall n j\,g_{n-j}/\f\quad (0\le j\le n),\qquad B_j=0\quad(j>n).
+\]
+Here $\fall n j=n!/(n-j)!$. The order of the $B_j$ runs backwards through the deletion data.
+
+\begin{theorem}\label{main}
+For fixed $n$, the list $B_0,\ldots,B_{\min(n,4\lfloor\sqrt{n/2}\rfloor)}$ determines at most two transpose orbits. If one shape is self-conjugate, there is only one orbit. The same conclusions hold for the entire sequence $(e_j)_{j\ge0}$ without prior knowledge of $n$.
+\end{theorem}
+
+\noindent Dale's question \cite{mo} asks whether there is always just one orbit. The argument below locates the first possible ambiguity and the rank at which a more detailed measurement detects it. It gives no pair with identical full extension counts. The bound in Theorem~\ref{main} concerns \emph{normalized terminal} data. A short initial segment of extension counts has quite different information content.
+
+\begin{center}
+\begin{tikzpicture}[x=0.365cm,y=-0.365cm]
+\foreach \i/\a in {0/6,1/3,2/3,3/3,4/3}{
+ \foreach \j in {1,...,\a}
+   \draw[draw=ink,fill=ink!7] (\j,\i) rectangle ++(1,1);
+}
+\foreach \x/\y in {6/0,3/4}
+  \draw[draw=ink,fill=accent] (\x,\y) rectangle ++(1,1);
+\begin{scope}[xshift=4.25cm]
+\foreach \i/\a in {0/6,1/4,2/4,3/2,4/2}{
+ \foreach \j in {1,...,\a}
+   \draw[draw=ink,fill=ink!7] (\j,\i) rectangle ++(1,1);
+}
+\foreach \x/\y in {6/0,4/2,2/4}
+  \draw[draw=ink,fill=accent] (\x,\y) rectangle ++(1,1);
+\end{scope}
+\end{tikzpicture}\\[-2pt]
+{\small\color{ink} Two shapes of area 18 agree through $B_6$. The shaded boxes are removable.\\
+Their different corner counts already distinguish them at $g_1$ (Section 7).}
+\end{center}
+
+
+\newpage
+\secname{From extensions to central characters}
+Work on functions on diagrams. Write $U$ for summation over the upper neighbours and $D$ for summation over the lower ones. Then $UD-DU=1$. Two distinct shapes of the same size admit a common upper neighbour precisely when they admit a common lower neighbour. These are their union and intersection. The diagonal difference is one, since there is one more addable box than removable box. Also $(U-D)\one=\one$. This is the differential-poset calculation \cite{stanDP} with the operators acting on functions.
+Using $U\exp(zD)=\exp(zD)(U+z)$, differentiate the right side below as a vector of formal series. The derivative is $U$ applied to it and its constant term is $\one$. Hence
+\begin{equation}\label{egf}
+ \sum_{j\ge0} e_j\frac{z^j}{j!}=
+ \exp(z+z^2/2)\sum_{j=0}^{n} g_j\frac{z^j}{j!}.
+\end{equation}
+Division recovers a polynomial of degree exactly $n$, including degree zero for the empty shape. Its last coefficient gives $\f/n!$. For related skew-tableau enumeration see \cite{stanSYT,oo}. The data here are totals over endpoints. Individual character queries, as in \cite{chow}, or separately supplied central characters, as in \cite{kemp}, are stronger data.
+
+\lead{Removing fixed points}
+A type $\rho$ will list only cycles of length at least two. Its support size is $|\rho|$. Let $z_\rho$ be the scalar by which its class sum acts on the irreducible module of shape $\lambda$, with $z_\vt=1$ and $z_\rho=0$ for $|\rho|>n$. Set $c_i=z_{(i)}$. Let $R_\rho$ count square roots in $\SN_{|\rho|}$ of a fixed permutation of this type, and $I_a$ count involutions in $\SN_a$. Define
+\[
+ A_k=\sum_{|\rho|=k}R_\rho z_\rho.
+\]
+For $0\le j\le n$,
+\begin{equation}\label{tri}
+ B_j=\sum_{k\le j}\binom{n-k}{j-k}I_{j-k} A_k.
+\end{equation}
+Indeed, by the branching rule $g_{n-j}$ is the inner product of the restricted character with the sum of all irreducible characters of $\SN_j$. The Frobenius--Schur formula identifies this sum with the number of square roots, since symmetric-group irreducibles have real orthogonal models \cite{sagan,serre}. A root preserves the fixed set by commutation and acts there as an involution. The ratio of the class sizes in $\SN_j$ and $\SN_n$ is $\fall j k/\fall n k$. Multiplication by $\fall n j/\f$ in the inner product gives \eqref{tri}. Thus equality of the given $B$ window is equivalent to equality of the corresponding $A$ window. Both sequences vanish past $n$.
+
+\lead{Products}
+For a list $v$ with multiplicities $h_i$, put $P_v=\prod_{i\in v}c_i$ and $Z_v=(\prod_i h_i!)z_v$. Disjoint cycles give $P_v=Z_v$ plus terms on strictly smaller support of the same permutation sign. This triangular relation can be inverted, also for lists longer in support than $n$ by interpreting absent classes as zero.
+
+\newpage
+\secname{Locating the first discrepancy}
+Let $A,B$ here denote the sets of Frobenius arm and leg lengths increased by $1/2$. Put $p_j=\sum_{x\in A}x^j-\sum_{y\in B}(-y)^j$. Transposition negates the even indices and fixes the odd ones. In particular $p_1=n$.
+\begin{lemma}\label{mom}
+The moments through $M=\lfloor\sqrt{2n}\rfloor$ determine the shape. For $2\le j\le n$, $p_j$ equals $j c_j$ plus a combination of class scalars of support $<j$ of sign $(-1)^{j-1}$.
+\end{lemma}
+\begin{proof}
+Compare $A_\lambda\cup(-B_\mu)$ and $A_\mu\cup(-B_\lambda)$, deleting their common entries. Each remaining set has size $s$. The $2s$ distinct signed half-integers have absolute sum at least $2\sum_{i=1}^s(i-1/2)=s^2$ and at most $2n$. Equal power sums through $s$ determine the sets by Newton's identities. Disjointness forces $s=0$.
+
+For a box of content $u$ (column minus row), sum $(u+1/2)^j-(u-1/2)^j$ over the shape. Telescoping on diagonal hooks gives $p_j$. By the Jucys--Murphy content rule \cite{murphy}, the sum of $u^a$ is the scalar of $\sum_i J_i^a$, where $J_i=\sum_{h<i}(h\,i)$. The highest exponent is $j-1$, with coefficient $j$. Distinct partners produce each $j$-cycle once, the centre being its largest letter. Repetitions use fewer letters. Every exponent has the parity of $j-1$.
+\end{proof}
+
+Orient each shape so that its first nonzero even-length $c_i$ is positive, if it exists. This is possible since transposition twists the character by sign. Compare distinct oriented shapes at fixed area, writing $\Delta$ for the second value minus the first. Define
+\[
+\begin{array}{ll}
+ r &\text{first even length with either scalar nonzero},\\
+ q &\text{first even length where the scalars differ},\\
+ t &\text{first odd length where the scalars differ}.
+\end{array}
+\]
+An absent index is infinite. By Lemma~\ref{mom}, $t\le M$ or $q\le L=2\lfloor M/2\rfloor$. For a product of even sign to differ it must involve a differing odd length, or a differing even length and a second even length at least $r$. A smaller even factor would kill both products. Thus at the first possible support $m=\min(t,r+q)$ only $(t)$ or $(r,q)$ can differ, since one candidate size is odd and the other even. The corresponding product difference is nonzero, including $q=r$ by orientation. If $m>n$, triangularity would make this product difference zero. Thus $m\le n$.
+
+The square-root weights detect $(t)$ with coefficient $1$ and $(r,r)$ with weight $r/2$ on the product. Distinct even cycles have no square root together. Hence for equal observations through $2L$, the only remaining case is $r<q\le L$, $t>m=r+q$, with $c_r$ common and $D=\Delta z_{(r,q)}=c_r\Delta c_q\ne0$. Here $m+2\le2L$.
+
+\newpage
+\secname{Two observations beyond the hidden pair}
+\begin{prop}\label{drop}
+In the remaining case of Section 3, put $T=\Delta c_{m+1}$. Then
+\begin{align}
+ \Delta A_{m+1}&=T-rqD,\label{eq1}\\
+ \Delta A_{m+2}&=-\frac{m(m+1)}{2} T+
+ \left(\frac{q(q+1)r(q-r)}2+\frac{r^2q(r-2)}4
+ -\frac{rq\{rq+r(m+2)\}}4\right)D \notag\\
+ &\hspace{12mm}+\one_{q=r+2}\frac q2\Delta(c_q^2).\label{eq2}
+\end{align}
+The formulas only require the stated first-difference conditions, with agreement of odd scalars through $m$. They also apply at the support boundary.
+\end{prop}
+\begin{proof}
+For each type put $w(v)=R_v/\prod_i h_i!$. In a square root, an odd cycle can stand alone and two equal cycles of length $i$ can interlace in $i$ ways. Consequently
+\[
+ \sum_v w(v)\prod_{i\in v}X_i=
+ \exp\left(\sum_{i\ge3,\ i\ {\rm odd}} X_i+\frac12\sum_{i\ge2} iX_i^2\right).
+\]
+In particular, $A_j=\sum_{|v|=j}w(v)Z_v$. A support loss of one in multiplying class sums comes from two cycles meeting once. Define $J$ on list-indexed quantities by summing over unordered pairs of positions $i,j$ (here denoting their lengths), replacing them by $u=i+j-1$, with multiplier $u$. For a prescribed output cycle there are $u$ choices of the common point. The factorials in $Z$ implement the labelling of equal output cycles.
+
+Write $H$ for the terms of support loss exactly two in the product expansion. Through loss two, triangular inversion gives
+\[
+ P=(1+J+H)Z,\qquad Z=(1-J+J^2-H)P.
+\]
+No fixed point can disappear at these losses. With just one repeated letter the result is a single joined cycle on the union, and with two repetitions any fixed point would cost at least one further unit. This also explains why the coefficients are independent of $n$. Terms with support above $n$ have zero class scalar, and the same triangular identities hold there.
+
+At support $m+1$ only the product $(m+1)$ can contribute a direct difference of even sign. The only square-root-admitting input joined to $(r,q)$ is $(r,r,q-r+1)$, of weight $r/2$ and multiplier $2q$. This proves \eqref{eq1}. At support $m+2$ the only direct difference with a square root is $(q,q)$ when $q=r+2$. A differing odd cycle of length $m+1$ cannot be accompanied by a cycle of length one in these lists. We now count all remaining contributions to \eqref{eq2}.
+
+\newpage
+\lead{One join to a single cycle}
+For two input cycles with length sum $m+2$, the total singleton contribution from two odd lengths at least three is $(m-2)/4$, counting ordered pairs with weight $1/2$. Pairing equal lengths adds $(m+2)/4$. Thus $-J$ gives $-m(m+1)T/2$.
+
+\lead{Two cycles sharing two letters}
+Fix the output cycles of lengths $r,q$. The common letters must lie one on each output cycle, giving $rq$ choices. Starting at the first common letter, the right factor follows $x-1$ subsequent letters of its output cycle, passes to the other common letter, and similarly takes $y-1$ subsequent letters there before returning. Here $1\le x\le r$, $1\le y\le q$. The left factor is then forced. Conversely cutting at the common letters recovers these data, so the right length is $x+y$ and the other length is $m+2-x-y$.
+
+There are $rq/2$ odd sums and $r$ sums equal to $(m+2)/2$. The former count gives the singleton contribution, the latter the extra pairing weight $(m+2)/2$. Summing over ordered lengths and dividing by two implements the factorial for equal lengths. Thus $-H$ contributes
+\[
+ -rq\left(\frac{rq}{4}+\frac{r(m+2)}4\right)D .
+\]
+
+\lead{Three cycles merging and a fourth surviving}
+An untouched even cycle needs a mate of the same length in the input. It must be $r$, since $q$ and two more nontrivial lengths cannot sum to $r+2$. For the three merging lengths $i+j+k=q+2$, the coefficient in $J^2$ is $q(2q+1)$ by the three choices of first pair. In $H$ it is $q^2$. To see this, on $q$ labelled letters there are $q!$ triples having a common letter, by ordering the remaining letters after that letter in the three cycles. With two different shared letters and central cycle of length $i$, there are $q!(i-1)$ possibilities. Choose the two ordered shared letters, their directed separation in the central cycle, and the ordering of the remaining letters in the available slots. Summing over the central position and adding the common-letter case gives $q!\,q$. Every product is a single cycle, by successively joining along a tree, so divide by $(q-1)!$.
+
+Marking the surviving $r$ and its mate gives weight $r$. The remaining two lengths sum to $q-r+2$, with weight $(q-r)/2$ by the first count above. Equivalently, differentiate the weight generating function with respect to $X_r$. This handles equal input lengths as well. The net contribution is $q(q+1)r(q-r)D/2$.
+
+\lead{Two disjoint joins}
+There are two orders in $J^2$ and one in $H$. In each pair one length is odd and one is even. The two even lengths must be equal, say $i$, and their pairing has weight $i$. The outputs are distinguished by length, so summing gives $rqD\sum_{i=2,4,\ldots,r-2}i=r^2q(r-2)D/4$. These cases exhaust loss two. Indeed two repetitions either form a double intersection or join components along two edges, with a triple intersection included in the latter count. This proves \eqref{eq2}.
+\end{proof}
+
+\newpage
+\secname{What a possible second candidate must satisfy}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Areas $0$ and $1$ are immediate. For $n\ge2$ we have $2L=4\lfloor\sqrt{n/2}\rfloor$. If two distinct oriented shapes survive the given window, the last paragraph of Section 3 applies. Past $n$ use $A_j=0$. Substituting $T=rqD$ in \eqref{eq2} gives
+\[
+ 0=\one_{q=r+2}\frac q2\,\Delta(c_q^2)-\frac{r^2q(4q+r+4)}2D .
+\]
+Since $D\ne0$, this forces
+\begin{equation}\label{reflect}
+ q=r+2,\qquad c_{r+2}(\lambda)+c_{r+2}(\mu)=r^2(5r+12)c_r.
+\end{equation}
+All pairs must have the same first nonzero even length and scalar. Three distinct candidates would have three distinct values of $c_{r+2}$ with equal pairwise sums, which is impossible. A self-conjugate shape has all even scalars zero and cannot belong to such a pair. Finally apply \eqref{egf}.
+\end{proof}
+
+\begin{cor}\label{extra}
+If the window leaves two candidates, a single additional endpoint statistic at rank $m=2r+2$ separates them. So does the content moment of degree $m$. In particular, shapes with the same multiset of absolute Frobenius endpoints are separated up to transpose by the window.
+\end{cor}
+\begin{proof}
+Let $E_j$ count downward chains ending in the one-row or one-column shape of size $j$, multiplied by $\fall n j/\f$. At $m$ the two shapes are distinct endpoints. The sum of the trivial and sign characters is two on even permutations and zero on odd ones. Repeating the inner product calculation of \eqref{tri} at rank $m$, only type $(r,q)$ differs among even types. Thus $\Delta E_m=2D$.
+
+Put $P_j^*=\sum_{\text{boxes}} u^j$. In $\sum_i J_i^m$, the top support contributes $c_{m+1}$ and the coefficient at $(r,q)$ is $rq$. Indeed, for support $m$ one partner repeats twice. The part between its occurrences creates the cycle away from the centre. If this cycle has length $b$ and the centre cycle has length $a$, there are $b$ choices of repeated letter and $a$ insertion slots in the ordered centre word. The centre is the largest moved letter. A fixed centre outside the support would require $m$ distinct partners and would itself move. Hence
+\begin{equation}\label{star}
+ \Delta P_m^*=T+rqD=2rqD\ne0.
+\end{equation}
+All lower even content moments agree by support and sign. Telescoping as in Lemma~\ref{mom} gives $\Delta p_{m+1}=(m+1)\Delta P_m^*$. An odd $p$ depends only on the absolute endpoints.
+\end{proof}
+\noindent The index $r$ is common to the remaining list. In particular the extra endpoint statistic need only be requested after forming that list. Equation \eqref{reflect} also gives a separating bit by testing which side of its midpoint contains $c_{r+2}$. Neither statistic is assumed to be available in the original question.
+
+\newpage
+\secname{Prescribing a first terminal discrepancy}
+\begin{theorem}\label{construction}
+Fix any even $q\ge4$ and any integer $K\ge0$. There are arbitrarily large pairs of equal area and equal dimension, in distinct transpose orbits, with
+\[
+ g_j(\lambda)=g_j(\mu)\quad(0\le j\le K),\qquad
+ \Delta B_j=0\quad(0\le j\le q+2),\qquad \Delta B_{q+3}\ne0 .
+\]
+In particular the initial extension counts agree through $K$, and the corresponding raw terminal counts agree through index $q+2$ counted from the end.
+\end{theorem}
+\begin{proof}
+Use distinct positive odd integers $x$ as twice the absolute Frobenius endpoints. A sign $\epsilon_x$ assigns each to an arm $(x-1)/2$ or a leg $(x-1)/2$. Balanced signs specify a diagram, with area $\sum x/2$. We will reverse just one balanced group of signs.
+
+\lead{A balanced block}
+Let $N=2^q$, $e_i=(-1)^{\operatorname{popcount}(i)}$ for $0\le i<N$, $a_i=1+2i$, $b_i=1+2Mi$ for odd $M>2N$, and $P=\prod_i b_i$. The identity
+\[
+ \sum_{i=0}^{N-1}e_i z^i=\prod_{h=0}^{q-1}(1-z^{2^h})
+\]
+has a zero of order exactly $q$ at $1$. Applying powers of $z\,d/dz$ shows that both lists have vanishing signed power sums below $q$ and nonzero signed $q$th sums. The odd numbers $w_{ij}=Pa_i/b_j$ are distinct, since reducing $a_i b_{j'}=a_{i'} b_j$ modulo $M$ first gives $i=i'$. With signs $e_ie_j$ their signed sums $S_t$ vanish for $-q<t<q$, by factoring the double sum and using $a$ for positive and $b$ for negative powers. Also $S_q\ne0$ because $\sum_j e_j b_j^{-q}>0$. Indeed
+\[
+ (q-1)!\sum_j e_j b_j^{-q}=
+ \int_0^\infty t^{q-1}e^{-t}\prod_{h=0}^{q-1}(1-e^{-2M2^h t})\,dt>0 .
+\]
+
+\lead{Reciprocal pairs}
+Choose odd $v>u>\max w_{ij}$ and an odd common multiple $C$ of $u,v$ and all $w_{ij}$, with $C>v^2$. Avoid the at most one positive value at which $S_q=C^q S_{-q}$. Make a group $U$ of all $w_{ij}$ and their reciprocals $C/w_{ij}$ with opposite signs. Make a group $V$ of $u,C/u$ positive and $v,C/v$ negative. These endpoints are all distinct. The signed sums in $U$ vanish through $q-1$ and are nonzero at $q$. The second signed sum in $V$ is nonzero because $x^2+C^2/x^2$ decreases for $0<x<\sqrt C$. Compare this assignment to its reversal on $U$ only. They are neither identical nor transposes.
+
+\newpage
+\lead{Dimension}
+Multiply all endpoints by the same large odd integer $T_0$, replacing $C$ by $CT_0^2$ in the involution. Continue to denote the rescaled numbers by $x,y,C$. With arms $\alpha_i$ and legs $\beta_i$ in decreasing order, the Frobenius dimension formula \cite{macdonald} reads
+\[
+ \frac{\f}{n!}=
+ \frac{\prod_{i<j}(\alpha_i-\alpha_j)(\beta_i-\beta_j)}
+ {\prod_i\alpha_i!\,\beta_i!\ \prod_{i,j}(\alpha_i+\beta_j+1)} .
+\]
+Factorials and within-group factors cancel. The dimension ratio is
+\[
+ R=\prod_{x\in U,\,y\in V}\left(\frac{|x^2-y^2|}{4}\right)^{\epsilon_x\epsilon_y}.
+\]
+The permutation $(x,y)\mapsto(C/x,C/y)$ reverses the exponent and multiplies the base by $C^2/(x^2y^2)$. These additional factors cancel because each group has sign sum zero. Thus $R=1/R$, hence $R=1$.
+
+\lead{Beginning of the deletion sequence}
+Write $d=N^2+2$ for the Durfee size. Scaling makes all arms and legs at least $K+1$, and gaps within either list at least $K+2$. The first $d$ row lengths are $\alpha_i+i$, with the column analogue $\beta_i+i$. There are $d$ independently removable row ends to the right of the Durfee square and $d$ column ends below. Before step $K$ each gap remains positive even after repeatedly shortening one end, and no deletion reaches the square. The two regions are disjoint and any removable box must be at one of these ends. Thus $g_j=(2d)^j$ through $K$. Apply \eqref{egf} for the extension prefix.
+
+\lead{End of the deletion sequence}
+All odd $p_j$ agree. Even $p_j$ agree below $q$, with $p_2\ne0$, and $\Delta p_q\ne0$. Thus $r=2$ and the first differing even scalar is $c_q$, by Lemma~\ref{mom}. Odd scalars agree through $m=2+q$. Indeed, for the first differing odd scalar at $t<m$, the lower-support even-sign terms of $p_t$ agree by Section 3, a contradiction. Consequently $\Delta A_j=0$ through $m$, since the exceptional pair has no square root. The first identity of \eqref{star}, prior to using equality at $m+1$, gives $0=\Delta P_m^*=T+rqD$ by equality of the odd moments. Then \eqref{eq1} and \eqref{tri} give
+\[
+ \Delta B_{q+3}=-2rqD\ne0.
+\]
+Arbitrarily large odd dilations are allowed. Equality of dimensions converts the normalized terminal equalities to raw ones.
+\end{proof}
+
+\noindent The construction strengthens the fixed-width obstruction in the initial project notes \cite{archive} by specifying the first differing normalized index. The examples vary with the desired widths. No limiting pair of finite diagrams is inferred.
+
+\newpage
+\secname{Checks and limits of the argument}\label{scope}
+\lead{A small diagnostic example}
+Consider $\lambda=(6,3,3,3,3)$ and $\mu=(6,4,4,2,2)$. Both have area $18$. Their common $B_0,\ldots,B_6$ are
+\[
+ 1,\quad 18,\quad 306,\quad 3216,\quad 29880,\quad 213120,\quad 1330560 .
+\]
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Diagram & $g_1$ & $f$ & $E_6$ & $B_7$\\
+\midrule
+$\lambda$ & 2 & 1,429,428 & 4,320 & 6,816,960\\
+$\mu$ & 3 & 6,534,528 & 5,400 & 6,808,320\\
+\bottomrule
+\end{tabular}
+\end{center}
+The row-and-column measurement detects a difference hidden by summing over all shapes of size six. These diagrams have different dimensions and different first deletion counts. They illustrate cancellation only.
+
+\lead{Independent finite checks}
+The script \texttt{independent.py} enumerates every partition of sizes $0$ through $42$ using integer downward recurrence. It checks the hook formula on transpose representatives and groups them by the exact normalized window. Among $313\,065$ diagrams, $156\,831$ representatives give maximum fibre size one at each fixed area. Direct upward counts verify \eqref{egf} in $684$ tests. The script checks both subsequent rows for $2\,236$ pairs with $(r,q)=(2,4)$ and the endpoint difference for $15$ such pairs through area $25$. The separate \texttt{reciprocal.py} checks signed powers at $q=4,6,8$ and cross factors at $q=4$. These computations are consistency checks. No finite search is used to deduce Theorems~\ref{main} and~\ref{construction}.
+
+\lead{Formal scope}
+The accompanying Lean files check selected arguments. \texttt{First} handles a minimum-support list implication, \texttt{TwoSteps} eliminates the four supplied coefficients, and \texttt{WindowFiber} connects the two equations to a two-element bound, a separating bit and conditional endpoint injectivity. \texttt{MomentRecovery} implements a Newton-identity step. The link from diagrams to these hypotheses, the class-algebra enumeration and the reciprocal construction are paper proofs. The additional modules in the repository concern related partial results. No complete formalization of either theorem or the general conjecture is claimed.
+
+\lead{Open issue}
+A genuine collision would require both sides of \eqref{reflect} to be realized by integral Frobenius coordinates while all later totals and the hook products agree. Ruling this out, or exhibiting such a pair, would decide the original question. The auxiliary endpoint measurement is outside the original data.
+
+\lead{Contributions and status}
+The maintainer \texttt{@qtyan0721} directed the research and requested cross-checking and publication. OpenAI models assisted with exploration, derivations, verification code, Lean and writing. This is an unrefereed research preprint. The maintainer is not represented as personally certifying each argument. No claim of priority or external endorsement is made.
+
+\newpage
+\secname{Guide to the accompanying research}
+The proofs above stand independently of the following research notes. Their computational and conditional conclusions are recorded separately in the \prj. The distinction between the number of removable corners and the number of diagonal cells is essential.
+
+\lead{Small parameters}
+One investigation treats pairs with \emph{sum of Durfee sizes seven} by bounding an integer discrepancy, reconstructing rational functions over finite fields, and forcing a contradictory divisibility. A different calculation treats \emph{at most six removable corners in each diagram} via congruences modulo $29$ and the first $28$ normalized observations. The latter uses the corrected double denominator in the two-direction comparison. Old counts from the earlier five-corner calculation have been withdrawn.
+
+\lead{Large parameters}
+Other notes study separated rows and columns, prime cores, and the distribution of endpoints. For a common self-conjugate $p$-core, one line of work removes a restriction on the positions of quotient components under additional balance or shape hypotheses. This does not cover arbitrary quotient configurations. Fixed-order agreement with unequal fourth moments is also studied separately from the equal-dimension construction in Section 6.
+
+\begingroup\small
+\begin{thebibliography}{10}
+\setlength{\itemsep}{3pt}
+\bibitem{mo} Dale. \href{https://mathoverflow.net/questions/444983}{Does counting extensions of standard Young tableaux determine its shape?} MathOverflow 444983 (2023).
+\bibitem{stanDP} R. P. Stanley. \href{https://math.mit.edu/~rstan/pubs/pubfiles/77.pdf}{Differential posets}. J. Amer. Math. Soc. \textbf{1} (1988), 919--961.
+\bibitem{stanSYT} R. P. Stanley. On the enumeration of skew Young tableaux. \href{https://arxiv.org/abs/math/0106115}{arXiv:math/0106115}.
+\bibitem{oo} A. Okounkov and G. Olshanski. Shifted Schur functions. \href{https://arxiv.org/abs/q-alg/9605042}{arXiv:q-alg/9605042}.
+\bibitem{chow} T. Y. Chow and J. Paulhus. Algorithmically distinguishing irreducible characters of the symmetric group. \href{https://arxiv.org/abs/2006.00035}{arXiv:2006.00035}.
+\bibitem{kemp} G. Kemp and S. Ramgoolam. BPS states, conserved charges and centres of symmetric group algebras. \href{https://arxiv.org/abs/1911.11649}{arXiv:1911.11649}.
+\bibitem{sagan} B. E. Sagan. \emph{The Symmetric Group}, 2nd ed. Springer, 2001.
+\bibitem{serre} J.-P. Serre. \emph{Linear Representations of Finite Groups}. Springer, 1977.
+\bibitem{murphy} G. E. Murphy. A new construction of Young's seminormal representation of the symmetric groups. J. Algebra \textbf{69} (1981), 287--297.
+\bibitem{macdonald} I. G. Macdonald. \emph{Symmetric Functions and Hall Polynomials}, 2nd ed. Oxford University Press, 1995.
+\bibitem{archive} MO444983 project. \href{https://github.com/qtyan0721/MO444983-Young-Diagrams/tree/eb0ac28ebce0599deb5483fcdf0457aa33344bd2}{Initial notes and computation archive}, 14 December 2026. See Characters, Recovery and FixedWidth.
+\end{thebibliography}
+\endgroup
+\end{document}

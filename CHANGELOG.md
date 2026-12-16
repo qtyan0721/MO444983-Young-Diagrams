@@ -1,3 +1,11 @@
+# v0.2.0 · 2026-12-17
+
+- Added a ten-page English preprint and LaTeX source with the two-orbit argument, endpoint test and prescribed first terminal discrepancy.
+- Curated 27 Japanese notes, a cross-team summary, corrections, reproduction instructions and exact checks.
+- Replayed the six original Lean sources with 31 additional modules, including the Observation and WindowFiber proofs.
+- Preserved the initial notes as dated documents. Consult the new summary for the scope of subsequent results.
+- Superseded the old five-corner counts with the corrected two-denominator treatment. General uniqueness is unresolved.
+
 # v0.1.0 · 2026-12-14
 
 First public research snapshot for MO444983. The conjecture remains open in this work.

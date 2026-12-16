@@ -1,21 +1,27 @@
-# Young diagram reconstruction · MO444983
+# Young diagram reconstruction from tableau extension counts
 
-**v0.1.0 · 2026-12-14 · Partial results for review. General uniqueness remains unresolved here.**
+**Research snapshot v0.2.0 · 17 December 2026 · Partial results, open for review**
 
-Can the number of extensions of a fixed standard Young tableau, observed at every length, recover its shape up to transposition? This repository records a proposed reduction to at most two candidates, tests for excluding the second candidate, and formal proofs of selected lemmas.
+[Read the paper](synthesis/paper/YoungDiagrams.pdf) · [LaTeX](synthesis/paper/YoungDiagrams.tex) · [日本語総括・訂正](synthesis/Results_JA.md) · [Verification](synthesis/VERIFICATION.md) · [Lean](synthesis/formal/) · [Computations](synthesis/checks/Computations.zip)
 
-**研究記録** [統合証明書](CERTIFICATE.md) ｜ [先行研究と新規性の範囲](PRIOR_ART.md) ｜ [再現手順](REPRODUCE.md) ｜ [初版の内容](CHANGELOG.md)
+The [MathOverflow question](https://mathoverflow.net/questions/444983/does-counting-extensions-of-standard-young-tableaux-determine-its-shape) asks whether the numbers of extensions of a fixed standard Young tableau at all lengths recover the shape up to transposition. Our paper gives an upper bound of **two transpose orbits**. We do not know whether two distinct orbits can survive all the counts.
 
-| Question | Location |
-|---|---|
-| Why can two even cycles hide the first discrepancy? | [Character calculations](notes/Characters.md) |
-| How many normalized terminal observations suffice for a two-element list? | [Recovery and asymptotic bound](notes/Recovery.md) |
-| What further constraints do repeated endpoints impose? | [Endpoint bounds and parity test](notes/Endpoints.md) |
-| Why can any fixed number of observations at both ends fail? | [Construction](notes/FixedWidth.md) |
-| Which parts were checked by Lean? | [Lean files](lean) · [Axiom reports](checks/lean.log) |
+## Results in the preprint
 
-The short window concerns normalized counts near the **end of the deletion sequence** with known area. It does not give the same bound for a prefix of extension counts. The mathematical notes are in Japanese. Python uses exact arithmetic. The six Lean files verify selected implications and do not constitute a formal proof of the MathOverflow conjecture.
+- For known area $n$, the normalized terminal deletion data through index $4\lfloor\sqrt{n/2}\rfloor$, capped at $n$, suffice for the two-orbit bound. A self-conjugate shape is unique. The extension sequence determines the area and the deletion sequence by a triangular transformation.
+- The remaining discrepancy must start with adjacent even cycle lengths. A single extra endpoint statistic separates the two candidates. This statistic goes beyond the totals in the original question.
+- For any prescribed initial length and any odd $s\ge 7$, there are equal-area, equal-dimension non-transpose pairs whose initial deletion counts agree and whose first normalized terminal discrepancy is exactly at $s$.
 
-Research lead and repository maintainer: [@qtyan0721](https://github.com/qtyan0721). The maintainer chose the research direction, coordinated independent explorations, and requested cross-checking and publication. AI assistance included OpenAI GPT-6.2 Sol for exploration and ChatGPT/Codex for derivations, checks, synthesis and implementation. The maintainer has not been represented as independently verifying every proof. No external endorsement or priority claim is implied.
+These arguments are independent of the computation-assisted small-parameter results in the [27 research notes](synthesis/notes/). The [corrected six-corner analysis](synthesis/notes/T05_Six.md) supersedes the old five-corner enumeration. The earlier counts obtained using a single copy of a repeated denominator are withdrawn. For combined Durfee size seven, read [the size bound](synthesis/notes/Total7.md) and [the finite-field exclusion](synthesis/notes/Seven_Pade.md) together.
 
-Original question: [MathOverflow 444983](https://mathoverflow.net/questions/444983/does-counting-extensions-of-standard-young-tableaux-determine-its-shape). [Left to Solve](https://lefttosolve.com/p/mo-444983).
+## Verification and scope
+
+The [pinned Lean replay](https://github.com/qtyan0721/MO444983-Young-Diagrams/actions/runs/49833672915) compiled and replayed 37 modules and reported the axiom dependencies of 164 declarations, using at most the three standard axioms. These formal results concern selected steps. In particular, the class-algebra enumeration and the translation from diagrams to the hypotheses of the fibre lemmas remain paper arguments. No complete Lean proof of the conjecture or of the main paper theorems is claimed.
+
+Run `python3 synthesis/checks/verify.py` from this snapshot for the integrity and independent example checks. Read [the verification guide](synthesis/VERIFICATION.md) for full instructions, coverage, and limits. The [initial snapshot](https://github.com/qtyan0721/MO444983-Young-Diagrams/tree/eb0ac28ebce0599deb5483fcdf0457aa33344bd2) includes the original [certificate](CERTIFICATE.md), [literature notes](PRIOR_ART.md), [reconstruction](notes/Recovery.md), [fixed-width construction](notes/FixedWidth.md), [checks](REPRODUCE.md) and [six Lean sources](lean/).
+
+## Attribution and citation
+
+Research direction and maintenance by [@qtyan0721](https://github.com/qtyan0721). OpenAI models (including GPT-6.2 Sol for exploration and ChatGPT/Codex for derivation, checks, code and synthesis) assisted with this project. The maintainer is not represented as independently certifying each proof. The manuscript is a public, unrefereed preprint. We claim no external endorsement, priority or settlement of [Left to Solve mo-444983](https://lefttosolve.com/p/mo-444983).
+
+Suggested citation — MO444983 project (@qtyan0721), *Two candidates for a Young diagram from extension counts*, research snapshot v0.2.0, 17 December 2026. Include the Git commit of the version used.
