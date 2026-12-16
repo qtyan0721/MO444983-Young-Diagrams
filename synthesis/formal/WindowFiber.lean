@@ -47,3 +47,21 @@ theorem withinWindow (r q L : ℕ) (hr : r % 2 = 0) (hq : q % 2 = 0)
 #print axioms oneBit
 #print axioms withinWindow
 end WindowFiber
+
+namespace WindowFiber
+/-- If the sum of the normalized row and column endpoint counts has
+    difference 2*c*Δv at the hidden support, it separates this fibre. -/
+theorem endpointInjective {α : Type*} {r c : ℚ} {v : α → ℚ → ℚ}
+    (hr : 0 < r) (hc : c ≠ 0) (hw : Witnesses r c v)
+    (rowCol : α → ℚ)
+    (h : ∀ a b, a ≠ b →
+      rowCol b - rowCol a = 2*c*(v b (r+2) - v a (r+2))) :
+    Function.Injective rowCol := by
+  intro a b he
+  by_contra hn
+  have hv := (adjacent hr hc hw a b hn).1
+  have nz := mul_ne_zero (mul_ne_zero (show (2 : ℚ) ≠ 0 by norm_num) hc)
+    (sub_ne_zero.mpr (Ne.symm hv))
+  exact nz ((h a b hn).symm.trans (sub_eq_zero.mpr he.symm))
+#print axioms endpointInjective
+end WindowFiber
