@@ -1,0 +1,30 @@
+name: Replay selected Young diagram proofs
+on:
+  push:
+    branches: [publication/young-20261217]
+    paths: ['synthesis/formal/**', '.github/workflows/mo444983-replay.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Lean and pinned Mathlib
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.33.1
+          export PATH="$HOME/.elan/bin:$PATH"
+          git clone --depth=1 --branch v4.33.1 https://github.com/leanprover-community/mathlib4.git "$RUNNER_TEMP/mathlib4"
+          mapfile -t imports < <(awk '/^import Mathlib[.]/{print $2}' lean/*.lean synthesis/formal/*.lean | sort -u)
+          cd "$RUNNER_TEMP/mathlib4"
+          test "$(git rev-parse HEAD)" = 0df444a360eaa60ab8c11dca51a86af692955474
+          lake exe cache get "${imports[@]}"
+      - name: Compile, print axiom dependencies and replay
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          cd "$RUNNER_TEMP/mathlib4"
+          bash "$GITHUB_WORKSPACE/synthesis/formal/replay.sh"
